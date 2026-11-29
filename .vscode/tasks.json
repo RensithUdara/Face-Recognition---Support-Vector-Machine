@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./train_data_2/Barack Obama/public/fonts/fa-solid-600.ttf"],
+      "args": ["./train_data_2/Barack Obama/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
